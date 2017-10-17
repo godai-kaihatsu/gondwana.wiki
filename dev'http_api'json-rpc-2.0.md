@@ -1,0 +1,3 @@
+- `/API/JSON-RPC-2.0/` に対して JSON RPC 2.0 の JSON をコンテントボディーとした POST リクエストを行います。
+- 必要に応じて RESPONSE から結果を確認、あるいは必要な値等の回収を行います。
+- ファイル単位の操作を伴う API では [FILESYSTEM](dev'http_api'filesystem) も用います。
