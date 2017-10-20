@@ -47,7 +47,7 @@
 params:
 
 ```json
-{ "unit:
+{ "unit":
   { "length": "ft"
   , "angle": "rad"
   }
