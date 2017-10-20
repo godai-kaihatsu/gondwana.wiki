@@ -2,6 +2,10 @@ Welcome to the GONDWANA wiki!
 
 # 一般ユーザー向け
 
+## バージョン情報
+
+1. [バージョンとコードネームの一覧](com'version'list)
+
 # プラグイン開発者向け
 
 ## HTTP API Subsystem
