@@ -16,7 +16,7 @@
 - 必要最小限のパラメーター構成は `vertices` `indices` です。
 - `unit.vertex` を `"local"` に設定する場合は `vertices` をオブジェクトのローカル座標として扱うのでオブジェクトのワールド座標は `location` で与えます。
 
-```json
+```js
 { "name": <string>         // optional
 , "tags": [ <tag:string> ] // optional
 , "unit":
