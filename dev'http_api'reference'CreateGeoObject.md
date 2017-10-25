@@ -4,10 +4,12 @@
 
 ## result
 
-生成した地物を一意に特定する id が返されます。
+成功した場合は `error_code` に `0` が与えられ、生成した地物を一意に特定する `id` も返されます。失敗した場合は `error_code` に `0` ではない値が返ります。
 
-```json
-<geo_object_id:number>
+```js
+{ "error_code": <number>
+, "id": <geo_object_id:number>
+}
 ```
 
 ## params
