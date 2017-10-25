@@ -58,6 +58,10 @@
 
 ## params
 
+- `columns` に与える文字列は `id` `name` `tags` など result で与えられる地物の情報のオブジェクトのキー値の群を定義する
+- `filter` は全て AND で動作する。
+- `filter` の `area` の `rectangular` `circle` は地物の altitude を無視する。
+
 ```js
 { "columns": [ <column_name:string> ]
 , "id": <number> // optional
