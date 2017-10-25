@@ -54,10 +54,24 @@
     , <a-unorm:number>
     ]
   ] //optional
+, "uvs":
+  [ [ <u-unorm:number>
+    , <v-unorm:numebr>
+    ]
+  ] //optional
 , "material_type": <string> // optional
 , "material_params":
   { <key:string>: <number>
   , ...
+  } // optional
+, "texture":
+  { "width": <number>
+  , "height": <number>
+  , "element_type": <string> // optional(default=rgba); rgba, rgb, rg, glayscale
+  , "data":
+    [ <element:value> // element_type = { rgba, rgb, rg } -> [ <r-unorm:number>, ... ], element_type = { glayscale } -> <v-unorm:number>
+    , ...
+    ]
   } // optional
 }
 ```
