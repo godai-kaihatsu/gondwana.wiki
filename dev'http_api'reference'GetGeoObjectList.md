@@ -77,7 +77,7 @@
 
 ```js
 { "columns": [ <column_name:string> ]
-, "id": <number> // optional
+, "ids": [ <geo_object_id:number>, ... ] // optional
 , "unit":
   { "vertex": <string> // optional(default=global); global (={altitude,latitude,longitude}), local
   , "length": <string> // optional(default=m); mm, cm, m, km
