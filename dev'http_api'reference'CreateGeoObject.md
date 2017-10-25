@@ -17,6 +17,8 @@
 - このメソッドは低レベルAPIであり、汎用的な多くのパラメーターはオプショナルです。
 - 必要最小限のパラメーター構成は `vertices` `indices` です。
 - `unit.vertex` を `"local"` に設定する場合は `vertices` をオブジェクトのローカル座標として扱うのでオブジェクトのワールド座標は `location` で与えます。
+- `material_type` を `"vertex_color"` に設定する場合は `vertex_colors` で頂点ごとの色付けを定義します。
+- `material_type` を `"texture"` に設定する場合は `uvs` で頂点ごとのテクスチャー座標、 `texture` でテクスチャー画像データを定義します。
 
 ```js
 { "name": <string>         // optional
@@ -54,10 +56,24 @@
     , <a-unorm:number>
     ]
   ] //optional
-, "material_type": <string> // optional(default=vertex_colored); vertex_colored, solid_color, rock, glass, grass, steel, etc.
+, "uvs":
+  [ [ <u-unorm:number>
+    , <v-unorm:numebr>
+    ]
+  ] //optional
+, "material_type": <string> // optional(default=vertex_colored); vertex_color, solid_color, rock, glass, grass, steel, texture, etc.
 , "material_params":
   { <key:string>: <number>
   , ...
+  } // optional
+, "texture":
+  { "width": <number>
+  , "height": <number>
+  , "element_type": <string> // optional(default=rgba); rgba, rgb, rg, glayscale
+  , "data":
+    [ <element:value> // element_type = { rgba, rgb, rg } -> [ <r-unorm:number>, ... ], element_type = { glayscale } -> <v-unorm:number>
+    , ...
+    ]
   } // optional
 }
 ```
