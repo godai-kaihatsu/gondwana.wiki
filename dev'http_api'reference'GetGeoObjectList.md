@@ -60,9 +60,8 @@
   , "texture":
     { "width": <number>
     , "height": <number>
-    , "element_type": <string>
     , "data":
-      [ <element:value>
+      [ <element:value> // [ <r-unorm:number>, <g-unorm:number>, ... ] or <grayscale-unorm:number>
       , ...
       ]
     }
