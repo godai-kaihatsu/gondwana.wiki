@@ -7,5 +7,9 @@
 - 注視点
     - 4.0.0.3
         - [GetLocation](dev'http_api'reference'GetLocation)
-
-
+- 地物
+    - 4.0.0.3
+        - [CreateGeoObject](dev'http_api'reference'CreateGeoObject)
+        - [UpdateeGeoObject](dev'http_api'reference'UpdateGeoObject)
+        - [RemoveGeoObject](dev'http_api'reference'RemoveGeoObject)
+        - [GeoObjectList](dev'http_api'reference'GetGeoObjectList)
