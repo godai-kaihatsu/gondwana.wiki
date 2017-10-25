@@ -61,7 +61,7 @@
     , <v-unorm:numebr>
     ]
   ] //optional
-, "material_type": <string> // optional(default=vertex_colored); vertex_color, solid_color, rock, glass, grass, steel, texture, etc.
+, "material_type": <string> // optional(default=vertex_color); vertex_color, solid_color, rock, glass, grass, steel, texture, etc.
 , "material_params":
   { <key:string>: <number>
   , ...
