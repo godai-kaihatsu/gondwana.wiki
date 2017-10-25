@@ -47,10 +47,24 @@
       ]
     , ...
     ]
-  , "material_type": <string> // vertex_colored, solid_color, rock, glass, grass, steel, wireframe, etc.
+  , "uvs":
+    [ [ <u-unorm:number>
+      , <v-unorm:numebr>
+      ]
+    ]
+  , "material_type": <string>
   , "material_params":
     { <key:string>: <number>
     , ...
+    }
+  , "texture":
+    { "width": <number>
+    , "height": <number>
+    , "element_type": <string>
+    , "data":
+      [ <element:value>
+      , ...
+      ]
     }
   }
 ]
