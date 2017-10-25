@@ -67,9 +67,8 @@
 , "texture":
   { "width": <number>
   , "height": <number>
-  , "element_type": <string> // optional(default=rgba); rgba, rgb, rg, glayscale
   , "data":
-    [ <element:value> // element_type = { rgba, rgb, rg } -> [ <r-unorm:number>, ... ], element_type = { glayscale } -> <v-unorm:number>
+    [ <element:value> // [ <r-unorm:number>, <g-unorm:number>, ... ] or <grayscale-unorm:number>
     , ...
     ]
   } // optional
