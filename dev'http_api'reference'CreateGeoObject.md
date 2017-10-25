@@ -22,10 +22,10 @@
 { "name": <string>         // optional
 , "tags": [ <tag:string> ] // optional
 , "unit":
-  { "vertex": <string> // global (={altitude,latitude,longitude}), local
-  , "length": <string> // mm, cm, m, km
-  , "angle": <string> // deg, rad
-  }
+  { "vertex": <string> // optional(default=global); global (={altitude,latitude,longitude}), local
+  , "length": <string> // optional(default=m); mm, cm, m, km
+  , "angle": <string> // optional(default=deg); deg, rad
+  } // optional
 , "location":
   { "latitude": <number> // optional
   , "longitude": <number> // optional
@@ -54,7 +54,7 @@
     , <a-unorm:number>
     ]
   ] //optional
-, "material_type": <string> // optional; vertex_colored, solid_color, rock, glass, grass, steel, etc.
+, "material_type": <string> // optional(default=vertex_colored); vertex_colored, solid_color, rock, glass, grass, steel, etc.
 , "material_params":
   { <key:string>: <number>
   , ...
