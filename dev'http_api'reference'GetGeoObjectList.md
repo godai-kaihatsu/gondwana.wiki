@@ -9,18 +9,14 @@
 
 ```js
 [ { "id": <geo_object_id:number>
-  , "name": <string> // optional
-  , "tags": [ <string> ] //optional
-  , "unit":
-    { "vertex": <string>
-    , "length": <string>
-    , "angle": <string>
-    }
+  , "name": <string>
+  , "tags": [ <string> ]
+  , "vertex_is_global_address": <boolean>
   , "location":
     { "latitude": <number>
     , "longitude": <number>
     , "altitude": <number>
-    }
+    } // optional; vertex_is_global_address が true の場合には定義されます。
   , "vertices":
     [ [ <local-x:number>
       , <local-y:number>
