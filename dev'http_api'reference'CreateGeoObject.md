@@ -19,28 +19,24 @@
 
 - このメソッドは低レベルAPIであり、汎用的な多くのパラメーターはオプショナルです。
 - 必要最小限のパラメーター構成は `vertices` `indices` です。
-- `unit.vertex` を `"local"` に設定する場合は `vertices` をオブジェクトのローカル座標として扱うのでオブジェクトのワールド座標は `location` で与えます。
+- `vertex_is_global_address` を `false` に設定する場合は `vertices` をオブジェクトのローカル座標として扱うのでオブジェクトのワールド座標は `location` で与えます。
 - `material_type` を `"vertex_color"` に設定する場合は `vertex_colors` で頂点ごとの色付けを定義します。
 - `material_type` を `"texture"` に設定する場合は `uvs` で頂点ごとのテクスチャー座標、 `texture` でテクスチャー画像データを定義します。
 
 ```js
 { "name": <string>         // optional
 , "tags": [ <tag:string> ] // optional
-, "unit":
-  { "vertex": <string> // optional(default=global); global (={altitude,latitude,longitude}), local
-  , "length": <string> // optional(default=m); mm, cm, m, km
-  , "angle": <string> // optional(default=deg); deg, rad
-  } // optional
+, "vertex_is_global_address": <boolean> // optional(default=false)
 , "location":
-  { "latitude": <number> // optional
-  , "longitude": <number> // optional
-  , "altitude": <number> // optional
-  } // optional
+  [ <alt:number>
+  , <lat:number>
+  , <lon:number>
+  ] // optional; if vertex_is_global_address=false then required.
 , "vertices":
-  [ [ <x-or-alt:number>
-    , <y-or-lat:number>
-    , <z-or-lon:number>
-    ] // note: these params are local coordinates. defaut unit is [m]
+  [ [ <alt:number> // [m]
+    , <lat:number> // [deg]
+    , <lon:number> // [deg]
+    ]
   ]
 , "indices":
   [ <number>
