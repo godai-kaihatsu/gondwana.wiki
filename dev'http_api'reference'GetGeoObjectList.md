@@ -84,15 +84,25 @@
   , "tag": <regex:string> // optional
   , "area":
     { "rectangler":
-      { "latitude":
-        [ <min-closed:number> // [deg]
-        , <max-open:number>  // [deg]
-        ] // note: range is [min-closed..max-open)
-      , "longitude":
-        [ <min-closed:number> // [deg]
-        , <max-open:number> // [deg]
-        ] // note: range is [min-closed..max-open)
-      } // optional
+      { "range:
+        { "latitude":
+          [ <min-closed:number> // [deg]
+          , <max-open:number>  // [deg]
+          ] // note: range is [min-closed..max-open)
+        , "longitude":
+          [ <min-closed:number> // [deg]
+          , <max-open:number> // [deg]
+          ] // note: range is [min-closed..max-open)
+        } // optional
+      , "center":
+        { "latitude": <number> // [deg]
+        , "longitude": <number> // [deg
+        } // optional
+      , "delta":
+        { "latitude": <number> // [deg]
+        , "longitude": <number> // [deg
+        } // optional
+      } // optional; if use rectangular filter then required definition of any of range or ( center and delta )
     , "circle":
       { "center":
         { "latitude": <number> // [deg]
