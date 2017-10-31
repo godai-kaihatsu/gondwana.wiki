@@ -102,18 +102,23 @@
         { "latitude": <number> // [deg]
         , "longitude": <number> // [deg
         } // optional
+      , "inclusion_pattern": <string> // optional(default=any) any or all
       } // optional; if use rectangular filter then required definition of any of range or ( center and delta )
     , "circle":
       { "center":
         { "latitude": <number> // [deg]
-        , "longitude": <number> // [deg
+        , "longitude": <number> // [deg]
         }
       , "radius": <number> // [m]
+      , "inclusion_pattern": <string> // optional(default=any) any or all
       } // optional
     , "altitude":
-      [ <min-closed:number> // [m]
-      , <max-closed:number> // [m]
-      ] // optional; note: range is [min-closed..max-open), unit is [m]
+      { "range":
+        [ <min-closed:number> // [m]
+        , <max-closed:number> // [m]
+        ] // optional; note: range is [min-closed..max-open), unit is [m]
+      , "inclusion_pattern": <string> // optional(default=any) any or all
+      }
     } // optional
   } // optional
 } // optional
