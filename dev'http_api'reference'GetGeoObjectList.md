@@ -85,26 +85,26 @@
   , "area":
     { "rectangler":
       { "latitude":
-        [ <min-closed:number>
-        , <max-open:number>
+        [ <min-closed:number> // [deg]
+        , <max-open:number>  // [deg]
         ] // note: range is [min-closed..max-open)
       , "longitude":
-        [ <min-closed:number>
-        , <max-open:number>
+        [ <min-closed:number> // [deg]
+        , <max-open:number> // [deg]
         ] // note: range is [min-closed..max-open)
-      }
+      } // optional
+    , "circle":
+      { "center":
+        { "latitude": <number> // [deg]
+        , "longitude": <number> // [deg
+        }
+      , "radius": <number> // [m]
+      } // optional
+    , "altitude":
+      [ <min-closed:number> // [m]
+      , <max-closed:number> // [m]
+      ] // optional; note: range is [min-closed..max-open), unit is [m]
     } // optional
-  , "circle":
-    { "center":
-      { "latitude": <number>
-      , "longitude": <number>
-      }
-    , "radius": <number>
-    } // optional
-  , "altitude":
-    [ <min-closed:number>
-    , <max-closed:number>
-    ] // optiona; note: range is [min-closed..max-open), unit is [m]
   } // optional
 } // optional
 ```
