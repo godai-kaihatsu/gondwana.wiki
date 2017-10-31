@@ -84,7 +84,7 @@
   , "tag": <regex:string> // optional
   , "area":
     { "rectangler":
-      { "range:
+      { "range":
         { "latitude":
           [ <min-closed:number> // [deg]
           , <max-open:number>  // [deg]
