@@ -15,7 +15,7 @@ GeoObject に設定された Tag を削除します。
 
 - optional-A の何れかは必須。両方の定義がある場合は `id` のみ対象とする。
 - optional-B の何れかは必須。両方の定義がある場合は `tag` のみ対象とする。
-- `invalid_tag_is_not_an_error` が `true` の場合は存在しないタグを削除しようとしてもエラーとしない。
+- 複数のタグを対象とする場合は `invalid_tag_is_not_an_error` が必須となり、 `true` の場合は存在しないタグを削除しようとしてもエラーとしません。
 
 # Result
 
