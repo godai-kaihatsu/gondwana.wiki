@@ -14,6 +14,7 @@ GeoObject の位置を取得します。ローカルアドレスモード、グ�
 { "altitude": <number;m>
 , "latitude": <number;deg>
 , "longitude": <number;deg>
+}
 ```
 
 # Error
