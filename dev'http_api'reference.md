@@ -13,6 +13,7 @@
     - [GeoObject.SetAutoRemoveUnusedSharedMaterial](dev'http_api'reference'GeoObject.SetAutoRemoveUnusedSharedMaterial) >= 4.0.0.3
     - [GeoObject.GetAutoRemoveUnusedSharedTexture](dev'http_api'reference'GeoObject.GetAutoRemoveUnusedSharedTexture) >= 4.0.0.3
     - [GeoObject.SetAutoRemoveUnusedSharedTexture](dev'http_api'reference'GeoObject.SetAutoRemoveUnusedSharedTexture) >= 4.0.0.3
+    - [GeoObject.HasTag](dev'http_api'reference'GeoObject.HasTag) >= 4.0.0.3
     - [GeoObject.SetTag](dev'http_api'reference'GeoObject.SetTag) >= 4.0.0.3
     - [GeoObject.GetTag](dev'http_api'reference'GeoObject.GetTag) >= 4.0.0.3
     - [GeoObject.RemoveTag](dev'http_api'reference'GeoObject.RemoveTag) >= 4.0.0.3
