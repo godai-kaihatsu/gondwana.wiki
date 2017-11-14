@@ -27,7 +27,8 @@ null
 pattern 2:
 
 ```js
-[ { <string;id> : null or { "code": <number:error_code", "message": <string:error_message> }
+[ { <string;id> : null // or { "code": <number:error_code", "message": <string:error_message>
+  }
 ]
 ```
 
