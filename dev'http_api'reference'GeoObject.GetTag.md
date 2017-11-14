@@ -1,4 +1,4 @@
-# GeoObject.SetTag
+# GeoObject.GetTag
 
 GeoObject に設定された Tag を取得します。
 
