@@ -1,4 +1,4 @@
-# GeoObject.VertexIsGlobal
+# GeoObject.ConvertVertexModeFromLocalToGlobal
 
 GeoObject の頂点モードをローカルアドレスモードからグローバルアドレスモードへ変換します。
 
