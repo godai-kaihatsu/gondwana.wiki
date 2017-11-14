@@ -37,7 +37,3 @@
     - [SetTextureSources](dev'http_api'reference'SetTextureSources) >= 4.0.0.3
     - [GetTextureSources](dev'http_api'reference'GetTextureSources) >= 4.0.0.3
     - [CreateOrUpdate](dev'http_api'reference'CreateOrUpdate) >= 4.0.0.3
-    - [CreateGeoObject](dev'http_api'reference'CreateGeoObject) >= 4.0.0.3
-    - [UpdateeGeoObject](dev'http_api'reference'UpdateGeoObject) >= 4.0.0.3
-    - [RemoveGeoObject](dev'http_api'reference'RemoveGeoObject) >= 4.0.0.3
-    - [GeoObjectList](dev'http_api'reference'GetGeoObjectList) >= 4.0.0.3
