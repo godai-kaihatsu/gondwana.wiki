@@ -17,6 +17,7 @@
     - [GeoObject.SetTag](dev'http_api'reference'GeoObject.SetTag) >= 4.0.0.3
     - [GeoObject.GetTag](dev'http_api'reference'GeoObject.GetTag) >= 4.0.0.3
     - [GeoObject.RemoveTag](dev'http_api'reference'GeoObject.RemoveTag) >= 4.0.0.3
+    - [GeoObject.HasProperty](dev'http_api'reference'GeoObject.HasProperty) >= 4.0.0.3
     - [GeoObject.SetProperty](dev'http_api'reference'GeoObject.SetProperty) >= 4.0.0.3
     - [GeoObject.GetProperty](dev'http_api'reference'GeoObject.GetProperty) >= 4.0.0.3
     - [GeoObject.RemoveProperty](dev'http_api'reference'GeoObject.RemoveProperty) >= 4.0.0.3
