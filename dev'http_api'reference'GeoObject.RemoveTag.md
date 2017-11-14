@@ -21,13 +21,13 @@ GeoObject に設定された Tag を削除します。
 
 成功した場合は `null` 、失敗した場合はエラーオブジェクトが帰る。
 
-Params で `id` が有効な場合:
+ID が 1 件のみの場合:
 
 ```js
 null // or { "code": <number>, "message": <string> }
 ```
 
-Params で `ids` が有効な場合:
+ID が複数の場合:
 
 ```js
 { <string;id>: null // or { "code": <number>, "message": <string> }
