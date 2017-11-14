@@ -1,15 +1,43 @@
 - アプリケーション情報
-    - 4.0.0.3
-        - [GetProducttName](dev'http_api'reference'GetProductName)
-        - [GetProductVersionObject](dev'http_api'reference'GetProductVersionObject)
-        - [GetProductVersionString](dev'http_api'reference'GetProductVersionString)
-        - [GetProductNameAndVersionString](dev'http_api'reference'GetProductNameAndVersionString)
+    - [GetProducttName](dev'http_api'reference'GetProductName) >= 4.0.0.3
+    - [GetProductVersionObject](dev'http_api'reference'GetProductVersionObject) >= 4.0.0.3
+    - [GetProductVersionString](dev'http_api'reference'GetProductVersionString) >= 4.0.0.3
+    - [GetProductNameAndVersionString](dev'http_api'reference'GetProductNameAndVersionString) >= 4.0.0.3
 - 注視点
-    - 4.0.0.3
-        - [GetLocation](dev'http_api'reference'GetLocation)
+    - [GetLocation](dev'http_api'reference'GetLocation) >= 4.0.0.3
 - 地物
-    - 4.0.0.3
-        - [CreateGeoObject](dev'http_api'reference'CreateGeoObject)
-        - [UpdateeGeoObject](dev'http_api'reference'UpdateGeoObject)
-        - [RemoveGeoObject](dev'http_api'reference'RemoveGeoObject)
-        - [GeoObjectList](dev'http_api'reference'GetGeoObjectList)
+    - [NewGeoObject](dev'http_api'reference'NewGeoObject) >= 4.0.0.3
+    - [RemoveGeoObjects](dev'http_api'reference'RemoveGeoObjects) >= 4.0.0.3
+    - [RemoveGeoObject](dev'http_api'reference'RemoveGeoObject) >= 4.0.0.3
+    - [FindGeoObjects](dev'http_api'reference'FindGeoObjects) >= 4.0.0.3
+    - [SetTags](dev'http_api'reference'SetTags) >= 4.0.0.3
+    - [GetTags](dev'http_api'reference'GetTags) >= 4.0.0.3
+    - [RemoveTags](dev'http_api'reference'RemoveTags) >= 4.0.0.3
+    - [SetProperties](dev'http_api'reference'SetProperties) >= 4.0.0.3
+    - [GetProperties](dev'http_api'reference'GetProperties) >= 4.0.0.3
+    - [RemoveProperties](dev'http_api'reference'RemoveProperties) >= 4.0.0.3
+    - [SetLocation](dev'http_api'reference'SetLocation) >= 4.0.0.3
+    - [GetLocation](dev'http_api'reference'GetLocation) >= 4.0.0.3
+    - [SetVertices](dev'http_api'reference'SetVertices) >= 4.0.0.3
+    - [GetVertices](dev'http_api'reference'GetVertices) >= 4.0.0.3
+    - [SetIndices](dev'http_api'reference'SetIndices) >= 4.0.0.3
+    - [GetIndices](dev'http_api'reference'GetIndices) >= 4.0.0.3
+    - [SetNormals](dev'http_api'reference'SetNormals) >= 4.0.0.3
+    - [GetNormals](dev'http_api'reference'GetNormals) >= 4.0.0.3
+    - [SetUVs](dev'http_api'reference'SetUVs) >= 4.0.0.3
+    - [GetUVs](dev'http_api'reference'GetUVs) >= 4.0.0.3
+    - [SetVertexColors](dev'http_api'reference'SetVertexColors) >= 4.0.0.3
+    - [GetVertexColors](dev'http_api'reference'GetVertexColors) >= 4.0.0.3
+    - [SetTangents](dev'http_api'reference'SetTangents) >= 4.0.0.3
+    - [GetTangents](dev'http_api'reference'GetTangents) >= 4.0.0.3
+    - [SetMaterialType](dev'http_api'reference'SetMaterialType) >= 4.0.0.3
+    - [GetMaterialType](dev'http_api'reference'GetMaterialType) >= 4.0.0.3
+    - [SetMaterialParams](dev'http_api'reference'SetMaterialParams) >= 4.0.0.3
+    - [GetMaterialParams](dev'http_api'reference'GetMaterialParams) >= 4.0.0.3
+    - [SetTextureSources](dev'http_api'reference'SetTextureSources) >= 4.0.0.3
+    - [GetTextureSources](dev'http_api'reference'GetTextureSources) >= 4.0.0.3
+    - [CreateOrUpdate](dev'http_api'reference'CreateOrUpdate) >= 4.0.0.3
+    - [CreateGeoObject](dev'http_api'reference'CreateGeoObject) >= 4.0.0.3
+    - [UpdateeGeoObject](dev'http_api'reference'UpdateGeoObject) >= 4.0.0.3
+    - [RemoveGeoObject](dev'http_api'reference'RemoveGeoObject) >= 4.0.0.3
+    - [GeoObjectList](dev'http_api'reference'GetGeoObjectList) >= 4.0.0.3
