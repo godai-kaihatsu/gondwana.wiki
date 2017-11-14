@@ -17,13 +17,13 @@ GeoObject が Tag を含むか判定します。
 
 # Result
 
-Params で `id` が有効な場合:
+ID が 1 件のみの場合:
 
 ```js
 <bool>
 ```
 
-Params で `ids` が有効な場合:
+ID が複数の場合:
 
 ```js
 { <string;id>: <bool>
