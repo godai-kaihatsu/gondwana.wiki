@@ -43,6 +43,7 @@
   , { "type": "AltitudeRange"
     , "a": <number;m>
     , "b": <number;m>
+    , "inclusion_pattern": <string> // "Any", "All"
     } // optional
   ]
 }
