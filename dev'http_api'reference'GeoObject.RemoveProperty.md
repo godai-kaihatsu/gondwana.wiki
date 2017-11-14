@@ -1,4 +1,4 @@
-# GeoObject.HasProperty
+# GeoObject.RemoveProperty
 
 GeoObject からプロパティーを削除します。
 
@@ -9,11 +9,13 @@ GeoObject からプロパティーを削除します。
 , "ids": [ <number> ] // optional-A
 , "property: <string>       // optional-B
 , "properties: [ <string> ] // optional-B
+, "invalid_key_is_not_an_error": <bool> // optional
 }
 ```
 
 - optional-A の何れかは必須。両方の定義がある場合は `id` のみ対象とする。
 - optional-B の何れかは必須。両方の定義がある場合は `tag` のみ対象とする。
+- 複数のプロパティーを対象とする場合は `invalid_key_is_not_an_error` は必須となり、 `true` の場合には存在しないプロパティーをエラー扱いしません。
 
 # Result
 
