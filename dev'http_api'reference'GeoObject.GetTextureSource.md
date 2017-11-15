@@ -26,7 +26,7 @@ Pattern 1:
 [ { "data": [ <number> ]
   , "width": <number>
   , "height": <number>
-  , "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-FLOAT", "RG-FLOAT", "RGB-FLOAT", "RGBA-FLOAT"
+  , "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-F32", "RG-F32", "RGB-F32", "RGBA-F32"
   , "no_tiling": <bool> // optional; default = false
   , "preserve_border": <bool> // optional; default = false
   , "material_textre_id": <string> // optiona; default = "texture_0"
@@ -41,7 +41,7 @@ Pattern 1:
 { "data": [ <number> ]
 , "width": <number>
 , "height": <number>
-, "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-FLOAT", "RG-FLOAT", "RGB-FLOAT", "RGBA-FLOAT"
+, "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-F32", "RG-F32", "RGB-F32", "RGBA-F32"
 , "no_tiling": <bool>
 , "preserve_border": <bool>
 , "material_textre_id": <string>
