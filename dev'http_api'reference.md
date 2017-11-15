@@ -34,6 +34,7 @@
     - [GeoObject.SetIndex](dev'http_api'reference'GeoObject.SetIndex) >= 4.0.0.3
     - [GeoObject.GetIndex](dev'http_api'reference'GeoObject.GetIndex) >= 4.0.0.3
     - [GeoObject.SetNormal](dev'http_api'reference'GeoObject.SetNormal) >= 4.0.0.3
+    - [GeoObject.SetNormalFromVerticesAndIndice](dev'http_api'reference'GeoObject.SetNormalFromVerticesAndIndice) >= 4.0.0.3
     - [GeoObject.GetNormal](dev'http_api'reference'GeoObject.GetNormal) >= 4.0.0.3
     - [GeoObject.SetUV](dev'http_api'reference'GeoObject.SetUV) >= 4.0.0.3
     - [GeoObject.GetUV](dev'http_api'reference'GeoObject.GetUV) >= 4.0.0.3
