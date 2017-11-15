@@ -40,7 +40,7 @@ Pattern 3: 部分的な不連続の法線群を与える場合（主に部分更
     [ <number;normalized_normal_x>
     , <number;normalized_normal_y>
     , <number;normalized_normal_z>
-    ] // 法線1つ分の alt-lat-lon を渡す
+    ] // 法線1つ分の x-y-z を渡す
   } // index を key とし、法線の構成要素を array で value とした object として渡す 
 }
 ```
@@ -55,7 +55,7 @@ Pattern 4: 1つだけ与える場合（主に1点だけの更新時に使用）
   [ <number;normalized_normal_x>
   , <number;normalized_normal_y>
   , <number;normalized_normal_z>
-  ] // 法線1つ分の alt-lat-lon を渡す
+  ] // 法線1つ分の x-y-z を渡す
 }
 ```
 
