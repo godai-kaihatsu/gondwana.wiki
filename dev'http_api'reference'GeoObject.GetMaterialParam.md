@@ -15,6 +15,7 @@ Pattern 2: 一部のキーのみ取得
 ```js
 { "id": <number>
 , "keys": [ <string;key> ]
+, "invalid_key_is_not_an_error": <bool>
 }
 ```
 
