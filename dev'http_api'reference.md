@@ -46,6 +46,7 @@
     - [GeoObject.GetMaterialType](dev'http_api'reference'GeoObject.GetMaterialType) >= 4.0.0.3
     - [GeoObject.SetMaterialParam](dev'http_api'reference'GeoObject.SetMaterialParam) >= 4.0.0.3
     - [GeoObject.GetMaterialParam](dev'http_api'reference'GeoObject.GetMaterialParam) >= 4.0.0.3
+    - [GeoObject.SetSharedMaterialName](dev'http_api'reference'GeoObject.SetSharedMaterialName) >= 4.0.0.3
     - [GeoObject.SetTextureSource](dev'http_api'reference'GeoObject.SetTextureSource) >= 4.0.0.3
     - [GeoObject.GetTextureSource](dev'http_api'reference'GeoObject.GetTextureSource) >= 4.0.0.3
     - [GeoObject.CreateOrUpdate](dev'http_api'reference'GeoObject.CreateOrUpdate) >= 4.0.0.3
