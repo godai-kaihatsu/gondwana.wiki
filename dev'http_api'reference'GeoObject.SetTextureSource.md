@@ -27,6 +27,7 @@ Pattern 2: 既存のテクスチャーソース1つを再定義する場合
 ```js
 { "id": <number>
 , "index": <number>
+, "auto_resize: <bool>
 , "texturesource":
   [ { "data": [ <number> ]
     , "width": <number>
