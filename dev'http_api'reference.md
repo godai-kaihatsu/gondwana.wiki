@@ -51,6 +51,9 @@
     - [GeoObject.SetTextureSource](dev'http_api'reference'GeoObject.SetTextureSource) >= 4.0.0.3
     - [GeoObject.GetTextureSource](dev'http_api'reference'GeoObject.GetTextureSource) >= 4.0.0.3
     - [GeoObject.SetEnableCollision](dev'http_api'reference'GeoObject.SetEnableCollision) >= 4.0.0.3
+    - [GeoObject.GetEnableCollision](dev'http_api'reference'GeoObject.GetEnableCollision) >= 4.0.0.3
     - [GeoObject.SetEnablePhysics](dev'http_api'reference'GeoObject.SetEnablePhysics) >= 4.0.0.3
+    - [GeoObject.GetEnablePhysics](dev'http_api'reference'GeoObject.GetEnablePhysics) >= 4.0.0.3
     - [GeoObject.SetEnableGravity](dev'http_api'reference'GeoObject.SetEnableGravity) >= 4.0.0.3
+    - [GeoObject.GetEnableGravity](dev'http_api'reference'GeoObject.GetEnableGravity) >= 4.0.0.3
     - [GeoObject.CreateOrUpdate](dev'http_api'reference'GeoObject.CreateOrUpdate) >= 4.0.0.3
