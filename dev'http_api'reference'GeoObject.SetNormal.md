@@ -1,4 +1,4 @@
-# GeoObject.SetNormalGlobal
+# GeoObject.SetNormal
 
 GeoObject にグローバルアドレスモードで法線を設定します。
 
