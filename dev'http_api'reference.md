@@ -28,7 +28,8 @@
     - [GeoObject.ConvertVertexModeFromGlobalToLocal](dev'http_api'reference'GeoObject.ConvertVertexModeFromGlobalToLocal) >= 4.0.0.3
     - [GeoObject.SetRotation](dev'http_api'reference'GeoObject.SetRotation) >= 4.0.0.3
     - [GeoObject.GetRotation](dev'http_api'reference'GeoObject.GetRotation) >= 4.0.0.3
-    - [GeoObject.SetVertex](dev'http_api'reference'GeoObject.SetVertex) >= 4.0.0.3
+    - [GeoObject.SetVertexGlobal](dev'http_api'reference'GeoObject.SetVertexGlobal) >= 4.0.0.3
+    - [GeoObject.SetVertexLocal](dev'http_api'reference'GeoObject.SetVertexLocal) >= 4.0.0.3
     - [GeoObject.GetVertex](dev'http_api'reference'GeoObject.GetVertex) >= 4.0.0.3
     - [GeoObject.SetIndex](dev'http_api'reference'GeoObject.SetIndex) >= 4.0.0.3
     - [GeoObject.GetIndex](dev'http_api'reference'GeoObject.GetIndex) >= 4.0.0.3
