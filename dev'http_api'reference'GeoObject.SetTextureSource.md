@@ -12,7 +12,7 @@ Pattern 1: テクスチャーソース群を完全なリストとして設定す
   [ { "data": [ <number> ]
     , "width": <number>
     , "height": <number>
-    , "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-FLOAT", "RG-FLOAT", "RGB-FLOAT", "RGBA-FLOAT"
+    , "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-F32", "RG-F32", "RGB-F32", "RGBA-F32"
     , "no_tiling": <bool> // optional; default = false
     , "preserve_border": <bool> // optional; default = false
     , "material_textre_id": <string> // optiona; default = "texture_0"
@@ -29,16 +29,15 @@ Pattern 2: 既存のテクスチャーソース1つを再定義する場合
 , "index": <number>
 , "auto_resize: <bool>
 , "texturesource":
-  [ { "data": [ <number> ]
-    , "width": <number>
-    , "height": <number>
-    , "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-FLOAT", "RG-FLOAT", "RGB-FLOAT", "RGBA-FLOAT"
-    , "no_tiling": <bool> // optional; default = false
-    , "preserve_border": <bool> // optional; default = false
-    , "material_textre_id": <string> // optiona; default = "texture_0"
-    , "shared_texture_name": <string> // optional; default = ""
-    }
-  ]
+  { "data": [ <number> ]
+  , "width": <number>
+  , "height": <number>
+  , "type": <string> // "R-UINT8", "RG-UINT8", "RGB-UINT8", "RGBA-UINT8", "R-F32", "RG-F32", "RGB-F32", "RGBA-F32"
+  , "no_tiling": <bool> // optional; default = false
+  , "preserve_border": <bool> // optional; default = false
+  , "material_textre_id": <string> // optiona; default = "texture_0"
+  , "shared_texture_name": <string> // optional; default = ""
+  }
 }
 ```
 
