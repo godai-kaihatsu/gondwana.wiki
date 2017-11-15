@@ -15,6 +15,7 @@ GeoObject のマテリアルパラメーターを設定します。
 
 - "material_param" が設定された場合は最初の1件のみ設定します。
 - "material_params" が設定された場合は全てのマテリアルパラメーターを設定します。
+- マテリアルパラメーターは key-value の組みからなり、 key は文字列、 value は scalar （単一の数値）または vector （4個1組の数値）の何れかを設定できます。
 
 # Result
 
