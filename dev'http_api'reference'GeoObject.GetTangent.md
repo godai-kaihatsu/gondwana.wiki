@@ -1,4 +1,4 @@
-# GeoObject.GetVertex
+# GeoObject.GetTangent
 
 X正接を取得します。
 
