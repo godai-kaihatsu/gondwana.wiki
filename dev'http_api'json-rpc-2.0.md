@@ -31,3 +31,7 @@
 # Filesystem API
 
 JSON ではバイナリーの扱いが非効率的となるため、将来的にファイル単位の操作を伴う API では [FILESYSTEM](dev'http_api'filesystem) を併用可能とする予定です。
+
+# Example
+
+- [API Reference / GetProductName](dev'http_api'reference'GetProductName) に `curl` によるリクエストとレスポンスの例があります。
