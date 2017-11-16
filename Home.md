@@ -19,6 +19,7 @@ Welcome to the GONDWANA wiki!
 ## GeoObject API
 
 1. [頂点を設定する際のグローバルアドレスモードとローカルアドレスモード](dev'geo_object_api'address_mode)
+2. [GeoObject API / Hello, World!](dev'geo_object_api'hello_world)
 
 ## HTTP API Subsystem
 
