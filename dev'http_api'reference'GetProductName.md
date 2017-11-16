@@ -12,10 +12,28 @@ n/a
 <string> // アプリケーションの名称
 ```
 
-## 例
+## Example
 
-#### Response
+request:
+
+```sh
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GetProductName" }'
+```
+
+response-header:
+
+```sh
+HTTP/1.1 200 OK
+Content-Length: 55
+Content-Type: application/json
+```
+
+response-body:
 
 ```json
-"G4"
+{
+        "jsonrpc": "2.0",
+        "id": null,
+        "result": "G4"
+}
 ```
