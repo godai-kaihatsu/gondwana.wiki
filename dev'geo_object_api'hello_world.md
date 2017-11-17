@@ -44,33 +44,38 @@ Step.2 で与えた 3 点の経緯度を囲う三角形1枚のメッシュを表
 
 # 2. マテリアルを設定、見た目を変える
 
-Note: 2017-11-16 以下は執筆途中です。
+GeoObject に「マテリアル」を設定するとメッシュ表面の見た目を変更できます。
 
-## 2.1. 固定色で塗り潰す
-
-## 2.2. 頂点ごとに色を設定する
-
-## 2.3. G4 にプリセットされているマテリアルを使う
-
-- [GeoObject.SetMaterialType](dev'http_api'reference'GeoObject.SetMaterialType) を使用するとメッシュに適用するマテリアルを変更し、見た目を変えられる。
-- ユーザー定義のテクスチャーまたはシステム内蔵のテクスチャーを使用するマテリアルを意図通りに表示するためには [GeoObject.SetUV]((dev'http_api'reference'GeoObject.SetUV) で頂点ごとの UV 座標も設定する。
-
-草っぽくしてみる:
+## 2.1. 固定色で塗り潰す SolidColor / SolidColorTranslucent
 
 ```sh
-curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "Grass" } }'
+# 「マテリアル」を設定します。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "SolidColor" } }'
 ```
-
-岩っぽくしてみる:
 
 ```sh
-curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "Rock" } }'
+# 「マテリアル」に「マテリアルパラメーター」を設定します。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialParam", "params": { "id": 0, "material_param": { "Color": [ 1,0,0,1 ] } } }'
 ```
 
-何も設定しない状態に戻す:
+![image](https://user-images.githubusercontent.com/115972/32926268-bce469b6-cb89-11e7-8a76-721cd7765bef.png)
 
 ```sh
-curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "None" } }'
+# 「マテリアルパラメーター」は複数のパラメーター群を1回のAPIの呼び出しだけで設定する事もできます。
+# （ material_param の代わりに material_params を使います。）
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialParam", "params": { "id": 0, "material_params": { "Color": [ 0,1,1,1 ], "BaseColorFactor":1, "EmmisiveColorFactor":0 } } }'
 ```
 
-Note: マテリアルの設定はメッシュの生成前でも生成後でも、既にマテリアルを設定した後に異なるマテリアルにしたい場合でも ID が有効な GeoObject に対してはいつでも可能です。他の APIs も同様です。
+![image](https://user-images.githubusercontent.com/115972/32926449-93ccbac8-cb8a-11e7-9953-1c6b1f2274e8.png)
+
+```sh
+# 半透明を扱いたい場合はマテリアル `SolidColorTranslucent` を使用します。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "SolidColorTranslucent" } }'
+# 半透明な Color パラメーターを設定します。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialParam", "params": { "id": 0, "material_params": { "Color": [ 1,1,0,0.3 ] } } }'
+```
+
+- マテリアルタイプ `SolidColor`, `SolidColorTranslucent` には マテリアルパラメーター `Color`, `BaseColorFactor`, `EmmisiveColorFactor` を設定できます。
+    - `Color`: 色を unorm 実数値の RGBA の配列で設定します。不透明の赤は `[ 1,0,0,1 ]` と設定します。
+    - `BaseColorFactor` は太陽光などの光源によって陰影付けされる（基本的には設定した `Color` より暗くなる）色として拡散反射により発色する割合を unorm 実数値で設定します。デフォルトで `1` が設定されています。
+    - `EmmisiveColorFactor` はメッシュの表面自身が光源として光を発する度合いを unorm 実装値で設定します。他の光源によらず鮮やかに発色（発光）させたい場合に使用します。デフォルトで `0` が設定されています。
