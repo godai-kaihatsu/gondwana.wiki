@@ -14,6 +14,12 @@ Welcome to the GONDWANA wiki!
 4. [GPUの描画負荷の高さを見たい](com'view_mode'gpu_load)
 5. [GPUレベルのワイヤーフレームを見たい](com'view_mode'gpu_wireframe)
 
+# パワーユーザー向け
+
+1. [起動時間を高速化したい（代わりに実行中に「準備中」が発生しやすくなります）](pow'conf'pmc_pool_initial_count)
+1. [地形の LOD 下限・上限を制限したい](pow'conf'lod_min_max)
+1. [地形の注視点のセルの隣接セルの詳細化を制限したい](pow'conf'enable_adjacency_cells)
+
 # プラグイン開発者向け
 
 ## GeoObject API
