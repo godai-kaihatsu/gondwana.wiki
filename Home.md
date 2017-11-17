@@ -6,6 +6,11 @@ Welcome to the GONDWANA wiki!
 
 1. [バージョンとコードネームの一覧](com'version'list)
 
+## 基本的なウィンドウの操作
+
+1. [フルスクリーンモードとウィンドウモードを切り替えたい](com'basic_window'fullscreen)
+1. [手早く終了させたい](com'basic_window'quick_exit)
+
 ## 表示モードの切り替え
 
 1. [通常の表示に戻したい](com'view_mode'standard)
