@@ -81,3 +81,22 @@ curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc"
     - `EmmisiveColorFactor` はメッシュの表面自身が光源として光を発する度合いを unorm 実装値で設定します。他の光源によらず鮮やかに発色（発光）させたい場合に使用します。デフォルトで `0` が設定されています。
 
 Note: unorm は "unsigned normalized" の省略形で、「非負で正規化された」の意味で使用されます。現在の一般的な計算機で扱う実数値は浮動小数点数型でより具体的には多くの場合 IEEE754 の Binary32 を float 型とします。ゆえに、比率を表現する場合には一般に `[ 0.0 .. 1.0 ]` に正規化された非負の値、すなわち unorm または `[ -1.0 .. +1.0]` に符号付きで正規化された snorm を便利に応じて用います。これは例えば整数型であれば、 UINT16 型であれば `[ 0 .. 65535 ]` あるいは INT8 型であれば `[-128 .. +127]` に正規化して輝度などを表現する事の浮動小数点数型での対応とも言えます。
+
+## 2.2. 頂点ごとに色を設定する VertexColor / VertexColorTranslucent
+
+```sh
+# 半透明を扱いたい場合はマテリアル `SolidColorTranslucent` を使用します。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "VertexColor" } }'
+# 頂点色を設定します。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetVertexColor", "params": { "id": 0, "vertexcolors": [ 1,0,0,1, 0,1,0,1, 0,0,1,1 ] } }'
+```
+
+Note: VertexColor / VertexColorTranslucent でもマテリアルパラメーター `BaseColorFactor` / `EmmisiveColorFactor` は使用できます。
+
+## 2.3. テクスチャーを使用する Texture / TextureTranslucent
+
+Note: 2017-11-17 執筆中
+
+## 2.4. G4 にプリセットされているマテリアルを使う
+
+Note: 2017-11-17 執筆中
