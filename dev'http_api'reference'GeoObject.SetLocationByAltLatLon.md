@@ -1,4 +1,4 @@
-# GeoObject.SetLocation
+# GeoObject.SetLocationByAltLatLon
 
 GeoObject の地球上での位置を設定します。
 
