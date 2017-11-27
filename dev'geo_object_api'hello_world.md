@@ -95,8 +95,44 @@ Note: VertexColor / VertexColorTranslucent でもマテリアルパラメータ�
 
 ## 2.3. テクスチャーを使用する Texture / TextureTranslucent
 
-Note: 2017-11-17 執筆中
+```sh
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.New" }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetVertexLocal", "params": { "id": 0, "vertices": [ 0.0, 0.0, 0.0, -1000, -1000, 0, 1000, -1000, 0, -1000, 1000, 0, 1000, 1000, 0 ] } }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetUV", "params": { "id": 0, "uvs": [ 0.5,0.5, 0,0, 1,0, 0,1, 1,1 ] } }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetLocationByAltLatLon", "params": { "id": 0, "location": [ 200.0, 43.062096, 141.317 ] } }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetIndex", "params": { "id": 0, "indices": [ 0,1,2, 0,3,1, 0,2,4, 0,4,3, 0,2,1, 0,1,3, 0,4,2, 0,3,4 ] } }'
+# マテリアルタイプを Texture / TextureTranslucent へ設定すると標準で G4 ロゴのテクスチャーが表示される。
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "Texture" } }'
+```
+
+![image](https://user-images.githubusercontent.com/115972/33254622-f7e18d54-d38c-11e7-8ec9-4160e97aa6c2.png)
+
+```sh
+# テクスチャーデータを設定するとユーザー独自の任意のテクスチャーが表示される
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetTextureSource", "params": { "id": 0, "texturesources": [ { "data":[ 0,0,0,255, 255,0,0,255, 0,0,255,255, 255,255,255,255 ], "width":2, "height":2, "type":"RGBA-UINT8" } ] } }'
+```
 
 ## 2.4. G4 にプリセットされているマテリアルを使う
 
-Note: 2017-11-17 執筆中
+`Rock`, `Glass`, `Grass`, `Moss`, `Steel` などのマテリアルタイプを設定すれば予め G4 に組み込まれたテクスチャーを簡単に使用できます。
+
+```sh
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.New" }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetVertexLocal", "params": { "id": 0, "vertices": [ 0.0, 0.0, 0.0, -1000, -1000, 0, 1000, -1000, 0, -1000, 1000, 0, 1000, 1000, 0 ] } }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetUV", "params": { "id": 0, "uvs": [ 0.5,0.5, 0,0, 1,0, 0,1, 1,1 ] } }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetLocationByAltLatLon", "params": { "id": 0, "location": [ 200.0, 43.062096, 141.317 ] } }'
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetIndex", "params": { "id": 0, "indices": [ 0,1,2, 0,3,1, 0,2,4, 0,4,3, 0,2,1, 0,1,3, 0,4,2, 0,3,4 ] } }'
+# マテリアルタイプを `Moss` に設定するとそれらしい見た目になる
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetMaterialType", "params": { "id": 0, "material_type": "Moss" } }'
+```
+
+![image](https://user-images.githubusercontent.com/115972/33254854-2b576004-d38e-11e7-8205-107c91bad5ec.png)
+
+テクスチャーの繰り返し密度を変更したい場合は UV を調整する。
+
+```sh
+# UVで5倍の密度に凝集させる
+curl -Ss -i http://127.0.0.1:50080/api/json-rpc-2.0/ -X POST --data '{ "jsonrpc": "2.0", "id": null, "method": "GeoObject.SetUV", "params": { "id": 0, "uvs": [ 2.5,2.5, 0,0, 5,0, 0,5, 5,5 ] } }'
+```
+
+![image](https://user-images.githubusercontent.com/115972/33254914-8e1f5e76-d38e-11e7-8e8f-ce957785510b.png)
