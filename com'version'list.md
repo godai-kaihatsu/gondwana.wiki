@@ -7,5 +7,9 @@
 | 2017-10-10 | Released ( CBT ) | ↓       | ↓          |
 | 2017-10-31 | Postponement     | 4.0.0.4 | preview-2  |
 | 2017-11-16 | Released ( CBT ) | ↓       | ↓          |
-| 2017-11-30 | In-Developing    | 4.0.0.5 | preview-3  |
-| 2017-12-22 | Planed           | 4.0.0.6 | preview-4  |
+| 2017-11-16 | Released ( CBT ) | 4.0.0.5 | preview-2a |
+| 2017-11-17 | Released ( CBT ) | 4.0.0.6 | preview-2b |
+| 2017-11-20 | Released ( CBT ) | 4.0.0.7 | preview-2c |
+| 2017-11-27 | Released ( CBT ) | 4.0.0.8 | preview-2d |
+| 2017-??-?? | In-Developing    | 4.0.0.? | preview-3  |
+| 201?-??-?? | Planed           | 4.0.0.? | preview-4  |
