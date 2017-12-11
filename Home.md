@@ -2,6 +2,11 @@ Welcome to the GONDWANA wiki!
 
 # 一般ユーザー向け
 
+## G4 の始め方
+
+1. [ダウンロード](com'get_started'download)
+1. [タイルサービスの設定](com'get_started'tile_service)
+
 ## バージョン情報
 
 1. [バージョンとコードネームの一覧](com'version'list)
