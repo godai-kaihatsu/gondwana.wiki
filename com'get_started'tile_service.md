@@ -4,7 +4,7 @@ G4 のインストールディレクトリーの `G4/tile_service` に JSON 形�
 
 ## サンプル
 
-このリポジトリーの [tile_service/](tile_service/) に幾つかのサンプルを用意しています。
+このリポジトリーの [tile_service/](https://github.com/godai-kaihatsu/gondwana/tree/master/tile_service) に幾つかのサンプルを用意しています。
 
 ## ユーザー独自の定義方法
 
