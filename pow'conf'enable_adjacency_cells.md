@@ -43,7 +43,7 @@ enable_adjacency_cells=False
 
 ![image](https://user-images.githubusercontent.com/115972/34026575-69c6db5c-e19a-11e7-9300-9d3162ffaf09.png)
 
-`2` の場合には隣接タイルの LOD レベルは直下と同一レベルに安定する:
+`2` の場合にはタイル境界に近い場所でも隣接タイルの LOD レベルは直下と同一レベルに安定する:
 
 ![image](https://user-images.githubusercontent.com/115972/34026634-b7a3d410-e19a-11e7-899f-affaf81a82e8.png)
 
