@@ -62,3 +62,5 @@
 - [GeoObject.SetEnableGravity](dev'http_api'reference'GeoObject.SetEnableGravity) >= 4.0.0.4
 - [GeoObject.GetEnableGravity](dev'http_api'reference'GeoObject.GetEnableGravity) >= 4.0.0.4
 - [GeoObject.CreateOrUpdate](dev'http_api'reference'GeoObject.CreateOrUpdate) >= 4.0.0.4
+- [GeoObject.SetBillboard](dev'http_api'reference'GeoObject.SetBillboard) >= 4.0.0.11
+- [GeoObject.IsBillboard](dev'http_api'reference'GeoObject.IsBillboard) >= 4.0.0.11
