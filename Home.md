@@ -30,6 +30,15 @@ Welcome to the GONDWANA wiki!
 1. [キーボードで操作したい](com'target_and_camera'keyboard)
 1. [マウスで操作したい](com'target_and_camera'mouse)
 
+## 操作メニュー
+
+1. [メインメニュー](com'menu'main)
+2. [地形のワイヤーフレームメニュー](com'menu'wireframe)
+3. [地形の地図画像メニュー](com'menu'cartograph)
+4. [ロケーション座標指定移動メニュー](com'menu'move_to)
+5. [ロケーション検索移動メニュー](com'menu'find_location)
+6. [視野角メニュー](com'menu'fov)
+
 # パワーユーザー向け
 
 1. [起動時間を高速化したい（代わりに実行中に「準備中」が発生しやすくなります）](pow'conf'pmc_pool_initial_count)
