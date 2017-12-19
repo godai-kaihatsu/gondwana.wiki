@@ -33,11 +33,11 @@ Welcome to the GONDWANA wiki!
 ## 操作メニュー
 
 1. [メインメニュー](com'menu'main)
-2. [地形のワイヤーフレームメニュー](com'menu'wireframe)
-3. [地形の地図画像メニュー](com'menu'cartograph)
-4. [ロケーション座標指定移動メニュー](com'menu'move_to)
-5. [ロケーション検索移動メニュー](com'menu'find_location)
-6. [視野角メニュー](com'menu'fov)
+2. [地表 / ワイヤーフレームメニュー](com'menu'wireframe)
+3. [地表 / 地図画像タイルメニュー](com'menu'cartograph)
+4. [ロケーション / 座標指定移動メニュー](com'menu'move_to)
+5. [ロケーション / 検索メニュー](com'menu'find_location)
+6. [カメラ / 水平視野角メニュー](com'menu'fov)
 
 # パワーユーザー向け
 
