@@ -24,6 +24,12 @@ Welcome to the GONDWANA wiki!
 4. [GPUの描画負荷の高さを見たい](com'view_mode'gpu_load)
 5. [GPUレベルのワイヤーフレームを見たい](com'view_mode'gpu_wireframe)
 
+## 注視点とカメラの操作
+
+1. [ゲームパッドで操作したい](com'target_and_camera'gamepad)
+1. [キーボードで操作したい](com'target_and_camera'keyboard)
+1. [マウスで操作したい](com'target_and_camera'mouse)
+
 # パワーユーザー向け
 
 1. [起動時間を高速化したい（代わりに実行中に「準備中」が発生しやすくなります）](pow'conf'pmc_pool_initial_count)
