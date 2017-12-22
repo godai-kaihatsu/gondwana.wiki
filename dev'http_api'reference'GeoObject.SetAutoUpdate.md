@@ -8,7 +8,7 @@
 
 ```js
 { "id": <number>
-, "is_auto_update": <bool> // 有効にする場合 true, それ以外は false
+, "auto_update": <bool> // 有効にする場合 true, それ以外は false
 }
 ```
 # Result
