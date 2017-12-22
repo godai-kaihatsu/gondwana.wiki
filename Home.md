@@ -54,6 +54,7 @@ Welcome to the GONDWANA wiki!
 1. [頂点を設定する際のグローバルアドレスモードとローカルアドレスモード](dev'geo_object_api'address_mode)
 2. [GeoObject API / Hello, World!](dev'geo_object_api'hello_world)
 3. [SetMaterialType & SetMaterialParam / マテリアル設定](dev'geo_object_api'material)
+4. [GeoJSON を扱う](dev'geo_object'geo_json)
 
 ## HTTP API Subsystem
 
