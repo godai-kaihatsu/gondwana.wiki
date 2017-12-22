@@ -55,6 +55,7 @@ Welcome to the GONDWANA wiki!
 2. [GeoObject API / Hello, World!](dev'geo_object_api'hello_world)
 3. [SetMaterialType & SetMaterialParam / マテリアル設定](dev'geo_object_api'material)
 4. [GeoJSON を扱う](dev'geo_object'geo_json)
+5. [常にカメラの方を向くビルボード的な地物を設定する](dev'geo_object'billboard)
 
 ## HTTP API Subsystem
 
