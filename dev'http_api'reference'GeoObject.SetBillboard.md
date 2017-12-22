@@ -6,7 +6,7 @@ GeoObject のビルボードモードを設定します。
 
 ```js
 { "id": <number>
-, "billboard": <bool> // 有効にする場合 true, それ以外は false
+, "is_billboard": <bool> // 有効にする場合 true, それ以外は false
 }
 ```
 # Result
