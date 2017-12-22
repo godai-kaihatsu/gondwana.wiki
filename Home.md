@@ -56,6 +56,8 @@ Welcome to the GONDWANA wiki!
 3. [SetMaterialType & SetMaterialParam / マテリアル設定](dev'geo_object_api'material)
 4. [GeoJSON を扱う](dev'geo_object'geo_json)
 5. [常にカメラの方を向くビルボード的な地物を設定する](dev'geo_object'billboard)
+6. [DefaultRendering による点の簡易表示](dev'geo_object'default_rendering)
+7. [地形の標高に自動フィットする地物](dev'geo_object'nan_altitude)
 
 ## HTTP API Subsystem
 
