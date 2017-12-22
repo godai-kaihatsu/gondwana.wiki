@@ -11,5 +11,5 @@ GeoObject の自動アップデート状態を取得します。
 # Result
 
 ```js
-<bool:is_billboard> // 有効な場合は true, それ以外は false
+<bool> // 有効な場合は true, それ以外は false
 ```
