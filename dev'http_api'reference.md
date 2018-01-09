@@ -1,6 +1,6 @@
 # アプリケーション情報
 
-- [GetProducttName](dev'http_api'reference'GetProductName) >= 4.0.0.4
+- [GetProductName](dev'http_api'reference'GetProductName) >= 4.0.0.4
 - [GetProductVersionObject](dev'http_api'reference'GetProductVersionObject) >= 4.0.0.4
 - [GetProductVersionString](dev'http_api'reference'GetProductVersionString) >= 4.0.0.4
 - [GetProductNameAndVersionString](dev'http_api'reference'GetProductNameAndVersionString) >= 4.0.0.4
