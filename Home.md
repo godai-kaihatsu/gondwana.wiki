@@ -66,5 +66,6 @@ Welcome to the GONDWANA wiki!
 1. [有効にする方法](dev'http_api'enabling)
 1. [JSON-RPC-2.0実装の使い方](dev'http_api'json-rpc-2.0)
 1. [JSON-RPC-2.0実装で文字化けが発生した場合の対処法](dev'http_api'json-rpc-2.0_text_garbled)
+1. [JSON-RPC-2.0バッチ](dev'http_api'batch)
 1. [FILESYSTEMの使い方](dev'http_api'filesystem)
 1. [APIリファレンス](dev'http_api'reference)
