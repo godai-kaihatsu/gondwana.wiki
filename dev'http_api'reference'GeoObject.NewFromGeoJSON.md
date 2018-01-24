@@ -4,8 +4,19 @@ GeoJSON 形式のデータから GeoObject 群を生成します。
 
 # Params
 
+## 直接 GeoJSON を記述する場合
+
 ```js
 { "GeoJSON": <object:geo_json_object>
+}
+```
+
+## URL から間接的に GeoJSON を扱う場合
+
+- 4.0.0.15 以降 URL による間接的な扱いに対応しました。
+
+```js
+{ "url": <string:URL> // 例: "g4fs://tmp/my_something.geojson"
 }
 ```
 
