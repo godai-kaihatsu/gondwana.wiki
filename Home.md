@@ -30,12 +30,11 @@ Welcome to the GONDWANA wiki!
 1. [キーボードで操作したい](com'target_and_camera'keyboard)
 1. [マウスで操作したい](com'target_and_camera'mouse)
 
-## HHUD
+## HUD
 
 1. [ターゲットカーソル](com'hud'target_cursor)
 1. [操作インジケーター](com'hud'control_indicator)
 1. [地物](com'hud'geo_object)
-
 
 ## 操作メニュー
 
