@@ -1,6 +1,6 @@
 # GeoObject.SetShowName
 
-- GeoObject の `name` プロパティー値の画面への表示状態を設定します。
+- GeoObject の `name` プロパティー値の地物HUDへの表示状態を設定します。
 
 # Params
 
