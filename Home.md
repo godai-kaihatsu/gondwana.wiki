@@ -32,6 +32,7 @@ Welcome to the GONDWANA wiki!
 
 ## HUD
 
+1. [コンパス](com'hud'compass)
 1. [ターゲットカーソル](com'hud'target_cursor)
 1. [操作インジケーター](com'hud'control_indicator)
 1. [地物](com'hud'geo_object)
