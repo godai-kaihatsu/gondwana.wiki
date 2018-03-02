@@ -1,6 +1,6 @@
 # GeoObject.SetShowLonLat
 
-- GeoObject 経度と緯度の地物HUDへの表示状態を設定します。
+- GeoObject の経度と緯度の地物HUDへの表示状態を設定します。
 
 # Params
 
