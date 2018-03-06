@@ -1,5 +1,7 @@
 # ProceduralPlanet.GetDateTime
 
+日付と時刻を取得する。
+
 # params
 
 - (1) なし、 (2) `delta_minutes` でタイムゾーンの時差を与える、 (3) `iso8601` 形式を指定する3つのパターンが有効。
