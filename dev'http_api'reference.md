@@ -9,6 +9,15 @@
 
 - [GetLocation](dev'http_api'reference'GetLocation) >= 4.0.0.4
 
+# 惑星
+
+## 日時
+
+- [ProceduralPlanet.GetDateTime](dev'http_api'reference'ProceduralPlanet.GetDateTime)
+- [ProceduralPlanet.GetDateTimeTickFactor](dev'http_api'reference'ProceduralPlanet.GetDateTimeTickFactor)
+- [ProceduralPlanet.SetDateTime](dev'http_api'reference'ProceduralPlanet.SetDateTime)
+- [ProceduralPlanet.SetDateTimeTickFactor](dev'http_api'reference'ProceduralPlanet.SetDateTimeTickFactor)
+
 # 地物
 
 - [GeoObject.New](dev'http_api'reference'GeoObject.New) >= 4.0.0.4
