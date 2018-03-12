@@ -35,7 +35,7 @@ pointing_device_control_assignment_wheel=FOV
 1. `Nothing`: 割り当てなし
 1. `Target`: 注視点の操作（移動）
 1. `Eye`: 視点の操作（回転、遠近）
-1. `FOV`: 視界の操作（視野角）
+1. `FOV`: 視界の操作（視野角、 wheel に設定した場合のみ有効）
 
 ## >= 4.0.0.20
 
